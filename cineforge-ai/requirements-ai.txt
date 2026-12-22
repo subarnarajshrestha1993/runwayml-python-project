@@ -1,0 +1,5 @@
+-r requirements.txt
+diffusers>=0.32,<1
+transformers>=4.46,<5
+accelerate>=1,<2
+safetensors>=0.4,<1
